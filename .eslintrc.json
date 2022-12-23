@@ -2,8 +2,9 @@
   "parser": "@typescript-eslint/parser",
   "env": {
     "browser": true,
-    "es2021": true,
-    "jest": true
+    "jest": true,
+    "serviceworker": true,
+    "worker": true
   },
   "extends": [
     "react-app",
@@ -44,7 +45,18 @@
     "@typescript-eslint/comma-dangle": ["off"],
     "prettier/prettier": [
       "error",
-      { "singleQuote": true, "parser": "typescript", "endOfLine": "auto" }
+      {
+        "singleQuote": true,
+        "parser": "typescript",
+        "endOfLine": "auto"
+      }
+    ],
+    "react/function-component-definition": [
+      "off",
+      {
+        "namedComponents": "arrow-function",
+        "unnamedComponents": "arrow-function"
+      }
     ]
   },
   "settings": {
